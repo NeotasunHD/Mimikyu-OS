@@ -6,6 +6,8 @@ How can I check that my assistant still detects important messages when I reduce
 
 Mimikyu OS is my name for the rules, scheduled tasks and checks I use with Muse while preparing for a system administration course in Spain. Version 2.6 describes the private migration project. This public edition shares a method and a standalone demonstration.
 
+**[Try six reusable prompts](prompts/README.md)** for personal context, mail, Marketplace, dashboards, overnight work and validation. Each includes a test case.
+
 ## Try it offline
 
 From the repository root on Linux with Bash, awk and standard utilities, run these lines separately.
