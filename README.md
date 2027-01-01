@@ -6,6 +6,8 @@
 
 Este proyecto documenta cómo he configurado mi asistente personal sobre Muse mientras me preparo para estudiar Administración de Sistemas Informáticos en Red (ASIR). Llamo Mimikyu OS a ese conjunto de reglas, tareas y controles. La versión 2.6 corresponde a la optimización por etapas del sistema privado. Aquí comparto el método y una demostración independiente.
 
+**[Prueba seis prompts reutilizables](prompts/README.md)** para contexto personal, correo, Marketplace, panel diario, turno nocturno y validación. Cada uno incluye un caso de prueba.
+
 ## Prueba la idea en un minuto
 
 Desde la raíz, en Linux con Bash, awk y las utilidades habituales del sistema, ejecuta cada línea por separado.
